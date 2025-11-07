@@ -4,22 +4,38 @@
     <meta charset="UTF-8">
     <meta name=viewport content="width=device-width, initial-scale=1">
     <title>Checkout Page</title>
-
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+    </style>
 </head>
 <body>
 <main class="main-container">
-    <img class="image" src="" alt="Checkout Image">
-    <h1>Order Summary</h1>
-    <p>You can now listen to millions of songs, audiobooks, and podcasts on any device
-    anywhere you like!</p>
-    <div class="Current-plan">
-        <img class="icon" src="" alt="Music Icon">
-        <p class="plan type">Annual Plan</p>
-        <p>$59.99/year</p>
-        <a class="button" href="">Change</a>
+    <div class="image-container">
+    <img class="image" src="illustration-hero.svg" alt="Checkout Image">
     </div>
-    <a class="button-Pay" href="">Proceed to Payment</a>
-    <a class="button-Cancel" href="#">Cancel Order</a>
+    <div class="text-container">
+        <div class-="order-sum">
+        <h1>Order Summary</h1>
+        <p>You can now listen to millions of songs, audiobooks, and podcasts on any device
+            anywhere you like!</p>
+            </div>
+<!--        end of order summary div-->
+        <div class="plan-selection">
+            <div class="annual-plan">
+                <img src="icon-music.svg" alt="music-icon">
+                <div class="plan">
+                    <p id="annual-plan-p">Annual Plan</p>
+                    <p id="price">$59.99/year</p>
+                </div>
+            </div>
+            <a class="change-plan-btn" href="#">Change</a>
+        </div>
+        <div class="payment-btns">
+            <a class="payment-btn" href="#">Proceed to Payment</a>
+            <a class="cancel-btn" href="#">Cancel Order</a>
+        </div>
+    </div>
 </main>
 </body>
 </html>
